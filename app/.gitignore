@@ -1,0 +1,18 @@
+# Firebase config (DO NOT COMMIT THIS)
+**/google-services.json
+
+# Android Studio / Gradle
+.gradle/
+.idea/
+*.iml
+build/
+captures/
+local.properties
+.DS_Store
+
+# Keystore files (if any)
+*.jks
+*.keystore
+
+# Log files
+*.log
